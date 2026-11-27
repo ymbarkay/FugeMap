@@ -1,0 +1,58 @@
+{
+    // =======================================================
+    // AI / Copilot / Generative Coding Disablement Settings
+    // =======================================================
+
+    // Globally disables the GitHub Copilot extension features (requires the extension to be installed).
+    "github.copilot.enable": false,
+
+    // Disables all inline suggestions, which is the primary way Copilot, Tabnine, Codeium, and others provide completion.
+    "editor.inlineSuggest.enabled": false,
+
+    // Ensures that any AI-backed suggestions (like those from IntelliCode) are not shown in the suggestion list.
+    "editor.suggest.showAI": "never",
+
+    // Disables the integrated chat/AI panel in the workbench.
+    "workbench.panel.chat.enabled": false,
+
+    // Disables other potential AI features like semantic/deep model-based completions.
+    "editor.experimental.aiSuggest.enabled": false,
+
+    // Comprehensive toggle: Disables all built-in AI features in VS Code, including chat and inline suggestions.
+    "chat.disableAIFeatures": true,
+
+    // Disables the auto-fixing behavior provided by AI agents (like Copilot Chat Agent).
+    "github.copilot.chat.agent.autoFix": false,
+
+    // Explicitly disable Blackbox AI's inline completion feature, similar to Copilot.
+    "blackboxapp.blackbox.enableInlineCompletion": false,
+
+    // --- Extension Recommendations Disablement (Prevents AI Tools from showing up) ---
+
+    // Disables the feature where VS Code can recommend extensions based on your code and activity.
+    "extensions.ignoreRecommendations": true,
+
+    // Hides the "RECOMMENDED" section in the Extensions view, requiring manual selection to view.
+    "extensions.showRecommendationsOnlyOnDemand": true,
+
+    // Prevents specific AI extensions from ever being recommended or showing up in the recommended list.
+    "extensions.unwantedRecommendations": [
+        "github.copilot",
+        "ms-vscode.vscode-typescript-next",
+        "Blackboxapp.blackbox",
+        "TabNine.tabnine-vscode",           // Tabnine standard extension
+        "AmazonWebServices.amazon-q-vscode",// Amazon Q Developer (CodeWhisperer)
+        "amazonwebservices.aws-toolkit",    // AWS Toolkit (often contains Amazon Q/CodeWhisperer features)
+        "Codeium.codeium",                  // Codeium (now Windsurf)
+        "sourcegraph.cody-ai",              // Sourcegraph Cody
+        "Bito.Bito"                         // Bito AI Code Reviews
+    ],
+
+    // --- Telemetry and Experimentation Disablement ---
+
+    // Disables usage data collection for telemetry.
+    "telemetry.telemetryLevel": "off",
+
+    // Disables VS Code's experimentation framework, preventing opt-in to new preview features (often AI-related).
+    "workbench.enableExperiments": false,
+}
